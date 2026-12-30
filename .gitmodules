@@ -1,0 +1,6 @@
+[submodule "external/nerfstudio"]
+	path = external/nerfstudio
+	url = https://github.com/nerfstudio-project/nerfstudio.git
+[submodule "external/tour-builder"]
+	path = external/tour-builder
+	url = https://github.com/tobleron/robust-virtual-tour-builder.git
